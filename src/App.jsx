@@ -53,8 +53,8 @@ function App() {
     <div className="container">
       <h1>Find out your Country's Info!</h1>
       <Search search={handleSearch} />
-      {loading && <p>Loading country...</p>}
-      {error && <p className="error">{error}, Check your Internet Connection</p>}
+      {loading && <p style={{color:"white"}}>Loading country...</p>}
+      {error && <p className="error">{error}</p>}
       {country && <Display found={country} />}
     </div>
   );
